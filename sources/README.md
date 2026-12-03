@@ -35,8 +35,27 @@ Older Gemini archives: private repo `gemini-second-brain`.
 
 ## Claude (claude.ai, org madnessgate44)
 
-- About 200 chats listed in the main org. No dedicated lawyer-app chat. Only mention: "Prompt instinct request" (29ca08d2-15e3-4d29-90b8-712bc0a6f8c7).
-- Artifacts page: https://claude.ai/artifacts (not enumerated yet).
+Published artifacts (from the Claude artifacts page):
+
+| Artifact | Type | Date | Source chat |
+|---|---|---|---|
+| github-manager.html | text/html | 2026-06-11 | https://claude.ai/chat/866b2469-0274-4935-9078-6dcb8934e56e |
+| ContentFactory_V10_FINAL.md | text/markdown | 2026-05-27 | https://claude.ai/chat/fae8e817-061f-48a5-b534-3193db1bf391 |
+| gahiz-light.jsx | application/vnd.ant.react | 2026-03-31 | https://claude.ai/chat/9dd09fdd-459f-4105-bae2-4dc89ba543c4 |
+| InterviewProbe.jsx | application/vnd.ant.react | 2026-03-27 | https://claude.ai/chat/2f348eb0-a45c-4161-9ec5-33b0dda5d5cc |
+
+Projects:
+
+| Project | Description | Created |
+|---|---|---|
+| Amina — Noor (Arabic lessons) | Arabic lesson app for kids (Noor/Amina). Repo: github.com/madnessgate44-debug/Amina  Before proposin | 2026-12-01 |
+| watcher |  | 2026-11-01 |
+| MONEY SLAVR |  | 2026-07-03 |
+| Farm Os | Operating system to run a form using two master prompts one in each chat | 2026-06-25 |
+| Gahiz — جاهز` | Build and launch Gahiz (جاهز), an AI-powered interview preparation platform for Egyptian job seekers | 2026-05-07 |
+
+- About 200 chats listed in the main org. No dedicated lawyer-app chat. Only mention: "Prompt instinct request" (https://claude.ai/chat/29ca08d2-15e3-4d29-90b8-712bc0a6f8c7).
+- Unpublished artifacts live inside chats and come with the official export (see status below).
 - Older imported chats: private repo `claude-second-brain`.
 - Not scanned: the second org "Ahmed's Individual Org" (listing returned 403).
 
