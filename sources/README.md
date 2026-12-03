@@ -1,0 +1,57 @@
+# Sources: what Ahmad created on ChatGPT, Gemini, Claude and AI Studio
+
+Index built 2026-12-03 from live checks of the accounts. Grouped by platform. Raw export archives stay out of this repo (they go to Drive). Status of each export is at the bottom.
+
+## Google AI Studio (account madnessgate44@gmail.com)
+
+App list: https://aistudio.google.com/apps
+
+| App | What it is | Created / last seen | Link |
+|---|---|---|---|
+| AI Egyptian Solo Law Office | Mobile-first AI legal-office system for solo Egyptian lawyers: Chief of Staff orchestration, cases, research, strategy, red teaming, drafting, legal audit | created 2026-09-15 | https://aistudio.google.com/apps/a3a591b9-3c5c-4a39-811b-d4bf5489ca66 |
+| Lex Chambers (مكتب المحامي الرقمي - ليكس شامبرز مصر) | Digital law office for the Egyptian lawyer: cases, partner consults, contract audit, witness cross-examination room, fee statements in EGP | created 2026-09-15 | https://aistudio.google.com/apps/25915b5e-72e8-40e2-b106-2637b641007b |
+| GAHIZ | AI Studio app | see app list | https://aistudio.google.com/apps/17e67d97-08ec-4412-8aa7-2249c97e1914 |
+| Miss Noor | AI Studio app | see app list | https://aistudio.google.com/apps/62d09828-6ad0-4cd1-a9bc-6a934626f2c8 |
+| Firstborn / Forge | AI Studio app | see app list | https://aistudio.google.com/apps/751adabb-078b-47f8-b7e2-de65903f9186 |
+| Focus Shield | AI Studio app | see app list | https://aistudio.google.com/apps/414cdc41-8b0e-4523-9329-3731df793e8b |
+| Revenue Hunter | AI Studio app | see app list | https://aistudio.google.com/apps/49d5a550-d579-40e9-b13b-085d47cea2a8 |
+| Egypt Pharmacy WhatsApp Agent | AI Studio app | see app list | https://aistudio.google.com/apps/5b8477e3-10d5-4abd-8552-4bf773546745 |
+| Mission Control (Mish Mish & Mission Hub) | AI Studio app | see app list | https://aistudio.google.com/apps/f2692179-1096-44a2-8b0f-d6cb04c482cd |
+| Gemini API Workbench | AI Studio app | see app list | https://aistudio.google.com/apps/17f68f82-a749-4fa8-9e76-b3e39a136799 |
+| Proposal Copilot | AI Studio app | see app list | https://aistudio.google.com/apps/9352a45c-00e0-46c9-b1ee-af98cb406a5c |
+
+Source code copies:
+- Solo Law Office: private repo https://github.com/madnessgate44-debug/solo-law-office-probe-x (34 files, pushed 2026-12-03 from AI Studio).
+- Lex Chambers: private repo https://github.com/madnessgate44-debug/Mohamy
+
+## Gemini (gemini.google.com)
+
+| Chat | What it is | Link |
+|---|---|---|
+| Haseen: AI Legal Defender Architecture | WhatsApp-first consumer legal-protection app design (not the lawyer-office app) | https://gemini.google.com/app/f325c887f0bc08e6 |
+| الذكاء الاصطناعي والقانون في مصر | AI and law in Egypt | https://gemini.google.com/app/5d11de23e17ab1f8 |
+
+Older Gemini archives: private repo `gemini-second-brain`.
+
+## Claude (claude.ai, org madnessgate44)
+
+- About 200 chats listed in the main org. No dedicated lawyer-app chat. Only mention: "Prompt instinct request" (29ca08d2-15e3-4d29-90b8-712bc0a6f8c7).
+- Artifacts page: https://claude.ai/artifacts (not enumerated yet).
+- Older imported chats: private repo `claude-second-brain`.
+- Not scanned: the second org "Ahmed's Individual Org" (listing returned 403).
+
+## ChatGPT
+
+- Account madnessgate44 (test/Codex account): 274 chats scanned, no lawyer chat.
+- Account madnessgate40 (main account): not checked yet.
+
+## Export status (2026-12-03)
+
+| Platform | Requested | Status |
+|---|---|---|
+| Claude (44) | 4:41 PM | Ready. Link emailed 4:43 PM, valid 24h. Zip not yet stored. |
+| ChatGPT (44) | 4:40 PM | Waiting for the email. |
+| Gemini (Takeout) | not yet | To do. |
+| ChatGPT (40) | not yet | To do. |
+
+Lawyer-app write-ups and the sales plan live under `projects/lawyer-app/`, not here.
