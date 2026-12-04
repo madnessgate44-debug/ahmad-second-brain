@@ -64,13 +64,14 @@ Projects:
 - Account madnessgate44 (test/Codex account): 274 chats scanned, no lawyer chat.
 - Account madnessgate40 (main account): not checked yet.
 
-## Export status (2026-12-03)
+## Export status (updated 2026-12-04)
 
-| Platform | Requested | Status |
-|---|---|---|
-| Claude (44) | 4:41 PM | Ready. Link emailed 4:43 PM, valid 24h. Zip not yet stored. |
-| ChatGPT (44) | 4:40 PM | Waiting for the email. |
-| Gemini (Takeout) | not yet | To do. |
-| ChatGPT (40) | not yet | To do. |
+| Platform | Status |
+|---|---|
+| Claude (44) | Done. 215 chats exported, 6 zip parts in Drive: https://drive.google.com/drive/folders/10ShfhgfB74VFqc3mRm-pE34FmqyU8b14 . Index page: [claude-export.md](claude-export.md). |
+| Gemini, "Gemini" Takeout product | Done, but empty: only empty gems and scheduled-action files, no chats. Zips are in Drive root (takeout-20261204T090930Z). |
+| Gemini Apps, My Activity | Requested to Drive on 2026-12-04 11:13 AM. Pending, will land in Drive root as takeout-*.zip. |
+| ChatGPT (44) | No export email arrived. Browser session expired. Waiting for a sign-in tap from Ahmad. |
+| ChatGPT (40) | On hold. Needs a Google 40 sign-in tap from Ahmad. |
 
 Lawyer-app write-ups and the sales plan live under `projects/lawyer-app/`, not here.
