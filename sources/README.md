@@ -33,6 +33,18 @@ Source code copies:
 
 Older Gemini archives: private repo `gemini-second-brain`.
 
+## Gemini Apps, My Activity Takeout (December 4, 2026)
+
+Google Takeout finished the My Activity export and placed three ZIP parts in the private Drive `Takeout` folder: https://drive.google.com/drive/folders/1Uh-LGU6FPZcrNX1a6psHPD-bbE-dxHislxu8s7iRaKfchuNboLwznQsw0sBopQHh5y51idPh . The archive manifest confirms 5,691 files under `Gemini Apps`. The small part was inspected; the two large ZIP parts have arrived in Drive but are not yet unpacked. The complete filename inventory is stored as a private JSON file in [this Drive folder](https://drive.google.com/drive/folders/1YIDnronVCVNZQsDvDEjYDHon15q_bKGe?authuser=madnessgate44%40gmail.com): [gemini-apps-my-activity-filename-inventory.json](https://drive.google.com/file/d/14fkB-KA58UVCblSpzmOH5d0_28XDZhIJ/view?usp=drivesdk&authuser=madnessgate44%40gmail.com). Its names are grouped by file type and identify the archive path as `Takeout/Gemini Apps`.
+
+| Takeout part | Size | State | Drive |
+|---|---:|---|---|
+| `takeout-20261204T091318Z-001.zip` | 221,602 bytes | Downloaded and inspected for its HTML file manifest | [Open](https://drive.google.com/file/d/1eQLP2W_eV7i8DSu6vUvNyfI5BmGgZUd2/view?usp=drivesdk&authuser=madnessgate44%40gmail.com) |
+| `takeout-20261204T091318Z-1-001.zip` | 1,877,747,756 bytes | In Drive; not unpacked | [Open](https://drive.google.com/file/d/1UdAolmfBVRh1NozhkYaS4D0gXX3CXsKh/view?usp=drivesdk&authuser=madnessgate44%40gmail.com) |
+| `takeout-20261204T091318Z-1-002.zip` | 807,361,331 bytes | In Drive; not unpacked | [Open](https://drive.google.com/file/d/1YNwcYyQFkVxoy344pcYEbnL7-0tRQHUq/view?usp=drivesdk&authuser=madnessgate44%40gmail.com) |
+
+Manifest counts: 3,599 WAV audio files, 1,320 nested ZIPs, 453 images, 183 document/prompt files, 46 HTML files, 4 Python scripts, and other small groups. These are filename/type counts, not a review of each file's contents. Unpacking is blocked for now: Drive's download action has a 25 MB limit for the large parts, and the Colab attempt did not complete. No third-party unzip service was used.
+
 ## Claude (claude.ai, org madnessgate44)
 
 Published artifacts (from the Claude artifacts page):
@@ -70,7 +82,7 @@ Projects:
 |---|---|
 | Claude (44) | Done. 215 chats exported, 6 zip parts in Drive: https://drive.google.com/drive/folders/10ShfhgfB74VFqc3mRm-pE34FmqyU8b14 . Index page: [claude-export.md](claude-export.md). |
 | Gemini, "Gemini" Takeout product | Done, but empty: only empty gems and scheduled-action files, no chats. Zips are in Drive root (takeout-20261204T090930Z). |
-| Gemini Apps, My Activity | Requested to Drive on 2026-12-04 11:13 AM. Pending, will land in Drive root as takeout-*.zip. |
+| Gemini Apps, My Activity | Arrived in Drive on 2026-12-04. Manifest inventories 5,691 files; large ZIP parts are not yet unpacked. See the Gemini Apps section above. |
 | ChatGPT (44) | No export email arrived. Browser session expired. Waiting for a sign-in tap from Ahmad. |
 | ChatGPT (40) | On hold. Needs a Google 40 sign-in tap from Ahmad. |
 
